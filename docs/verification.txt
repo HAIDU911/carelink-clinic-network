@@ -1,0 +1,27 @@
+CareLink Clinic Network - Offline Verification Record
+Date: 2026-12-16
+Tool: pktlib 0.3.0 (Packet Tracer 9.0.1.0858 container)
+
+FIXED FILE: network/CareLink_Clinic_60_RealWorld_FIXED.pkt
+SHA-256: 4163ffcb840bf8f5b18546e8d5189feefd4150e88f33f2320df81ff755932345
+ORIGINAL:   network/CareLink_Clinic_60_RealWorld_ORIGINAL.pkt
+SHA-256: 05db00584bb5f93aa0228566860b6f2c0fde759c557d96ba27c2df6b8e403409
+
+RESULT: PASS
+- Reloads successfully; version 9.0.1.0858 preserved
+- 60 devices, 64 links, 22 labels, 13 drawings
+- pktlib audit: 0 findings
+- duplicate_macs(): empty
+- duplicate_link_locals(): empty
+- New link: ISB-FW-ASA GigabitEthernet1/4 <-> ISB-CORE-SW2 GigabitEthernet0/1
+- Core SW2 default route: 10.20.1.1
+- ASA backup route: inside2 10.20.0.0/16 via 10.20.1.2 metric 2
+- 8 tunnel interfaces: OSPF MD5 auth + key 1 (CareLinkOSPF)
+- 4 OSPF routers: no passive-interface Tunnel1 and Tunnel2
+- 20 core HSRP tracking statements (10 groups x 2 switches)
+- 2 edge HSRP tracking statements (G0/0, decrement 30)
+- 6 ephones registered in config (1-6)
+- Rebuild script reproduces the same configuration and audit result (new link memory IDs vary)
+
+NOT VERIFIED HERE: live Packet Tracer ping replies, OSPF adjacency, HSRP election, DHCP leases, ephone registration.
+Run docs/Ping_Test_Checklist.md in Cisco Packet Tracer 9.0.1 before the demo.
