@@ -16,7 +16,7 @@ jobs:
             echo 'Files already imported.'
             exit 0
           fi
-          curl -fsSL --retry 5 --retry-delay 5 'https://76ec71b272dd5f.app.lhr.life/carelink-bundle.tar.gz' -o /tmp/carelink-bundle.tar.gz
+          curl -fsSL --max-time 120 --retry 3 --retry-delay 5 'https://tmpfiles.org/dl/1797420046.5c6e8e6ab57293a2/wGAJ22XH8GlP/carelink-bundle.tar.gz' -o /tmp/carelink-bundle.tar.gz
           tar -xzf /tmp/carelink-bundle.tar.gz -C .
       - name: Commit imported files
         run: |
